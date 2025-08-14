@@ -1,0 +1,16 @@
+
+
+@font-face{
+	font-family:"PFAgoraSansPro-XThin";
+	src:url("../font/PFAgoraSansPro-XThin.eot") format("eot"),
+	url("../font/PFAgoraSansPro-XThin.woff") format("woff"),
+	url("../font/PFAgoraSansPro-XThin.ttf") format("truetype"),
+	url("../font/PFAgoraSansPro-XThin.svg#PFAgoraSansPro-XThin") format("svg");
+	
+	
+	font-family:"PF Agora Sans Pro Light Regular";
+	src:url("../font/PF Agora Sans Pro Light Regular.eot") format("eot"),
+	url("../font/PF Agora Sans Pro Light Regular.woff") format("woff"),
+	url("../font/PF Agora Sans Pro Light Regular.ttf") format("truetype"),
+	url("../font/PF Agora Sans Pro Light Regular.svg#PF Agora Sans Pro Light Regular") format("svg");
+}
